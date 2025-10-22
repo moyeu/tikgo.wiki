@@ -1,7 +1,3 @@
-> All commands assume Linux with `sudo` and systemd. Replace service names/paths with your actual ones.
-
----
-
 ## 0) Quick Facts
 
 **Core services**
@@ -448,7 +444,7 @@ done
 
 ---
 
-# 7) Contacts & Escalation Matrix (fill in)
+# 7) Contacts & Escalation Matrix
 
 | Role         | Name | Contact | Hours |
 | ------------ | ---- | ------- | ----- |
